@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-30 02:57",
+  "timestamp": "2026-11-30 12:43",
   "station_uuid": "e1aefc4e-3ca1-4018-8d91-455b69d35d41",
   "station": "ARAL Dürener Str. 407",
-  "preis_aktuell": 2.079,
-  "nachbar_mean": 2.044,
+  "preis_aktuell": 2.289,
+  "nachbar_mean": 2.254,
   "dip_oder_peak": "Peak",
   "delta_zu_nachbarn": 0.0355,
   "richtung_6h": "fällt",
@@ -13,122 +13,122 @@
   "prognose_stufen": [
     {
       "stunde_offset": 1,
-      "zeitpunkt": "2026-11-30 03:57",
+      "zeitpunkt": "2026-11-30 13:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 2,
-      "zeitpunkt": "2026-11-30 04:57",
+      "zeitpunkt": "2026-11-30 14:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 3,
-      "zeitpunkt": "2026-11-30 05:57",
+      "zeitpunkt": "2026-11-30 15:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 4,
-      "zeitpunkt": "2026-11-30 06:57",
+      "zeitpunkt": "2026-11-30 16:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 5,
-      "zeitpunkt": "2026-11-30 07:57",
+      "zeitpunkt": "2026-11-30 17:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 6,
-      "zeitpunkt": "2026-11-30 08:57",
+      "zeitpunkt": "2026-11-30 18:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 7,
-      "zeitpunkt": "2026-11-30 09:57",
+      "zeitpunkt": "2026-11-30 19:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 8,
-      "zeitpunkt": "2026-11-30 10:57",
+      "zeitpunkt": "2026-11-30 20:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 9,
-      "zeitpunkt": "2026-11-30 11:57",
+      "zeitpunkt": "2026-11-30 21:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 10,
-      "zeitpunkt": "2026-11-30 12:57",
+      "zeitpunkt": "2026-11-30 22:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 11,
-      "zeitpunkt": "2026-11-30 13:57",
+      "zeitpunkt": "2026-11-30 23:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 12,
-      "zeitpunkt": "2026-11-30 14:57",
+      "zeitpunkt": "2026-12-01 00:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 13,
-      "zeitpunkt": "2026-11-30 15:57",
+      "zeitpunkt": "2026-12-01 01:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 14,
-      "zeitpunkt": "2026-11-30 16:57",
+      "zeitpunkt": "2026-12-01 02:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 15,
-      "zeitpunkt": "2026-11-30 17:57",
+      "zeitpunkt": "2026-12-01 03:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 16,
-      "zeitpunkt": "2026-11-30 18:57",
+      "zeitpunkt": "2026-12-01 04:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 17,
-      "zeitpunkt": "2026-11-30 19:57",
+      "zeitpunkt": "2026-12-01 05:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 18,
-      "zeitpunkt": "2026-11-30 20:57",
+      "zeitpunkt": "2026-12-01 06:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 19,
-      "zeitpunkt": "2026-11-30 21:57",
+      "zeitpunkt": "2026-12-01 07:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 20,
-      "zeitpunkt": "2026-11-30 22:57",
+      "zeitpunkt": "2026-12-01 08:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 21,
-      "zeitpunkt": "2026-11-30 23:57",
+      "zeitpunkt": "2026-12-01 09:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 22,
-      "zeitpunkt": "2026-12-01 00:57",
+      "zeitpunkt": "2026-12-01 10:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 23,
-      "zeitpunkt": "2026-12-01 01:57",
+      "zeitpunkt": "2026-12-01 11:43",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 24,
-      "zeitpunkt": "2026-12-01 02:57",
+      "zeitpunkt": "2026-12-01 12:43",
       "richtung": "fällt"
     }
   ],
