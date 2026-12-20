@@ -1,134 +1,134 @@
 {
-  "timestamp": "2026-12-19 23:14",
+  "timestamp": "2026-12-20 02:07",
   "station_uuid": "e1aefc4e-3ca1-4018-8d91-455b69d35d41",
   "station": "ARAL Dürener Str. 407",
   "preis_aktuell": 2.009,
   "nachbar_mean": 2.031,
   "dip_oder_peak": "Dip",
   "delta_zu_nachbarn": -0.0225,
-  "richtung_6h": "fällt",
+  "richtung_6h": "steigt",
   "richtung_12h": "steigt",
   "empfehlung": "heute tanken",
-  "begruendung": "Günstiger Dip — in 12h steigt der Preis wieder",
+  "begruendung": "Aktuell günstig — Preis steigt in den nächsten Stunden",
   "prognose_stufen": [
     {
       "stunde_offset": 1,
-      "zeitpunkt": "2026-12-20 00:14",
+      "zeitpunkt": "2026-12-20 03:07",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 2,
-      "zeitpunkt": "2026-12-20 01:14",
+      "zeitpunkt": "2026-12-20 04:07",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 3,
-      "zeitpunkt": "2026-12-20 02:14",
-      "richtung": "fällt"
+      "zeitpunkt": "2026-12-20 05:07",
+      "richtung": "steigt"
     },
     {
       "stunde_offset": 4,
-      "zeitpunkt": "2026-12-20 03:14",
-      "richtung": "fällt"
+      "zeitpunkt": "2026-12-20 06:07",
+      "richtung": "steigt"
     },
     {
       "stunde_offset": 5,
-      "zeitpunkt": "2026-12-20 04:14",
-      "richtung": "fällt"
+      "zeitpunkt": "2026-12-20 07:07",
+      "richtung": "steigt"
     },
     {
       "stunde_offset": 6,
-      "zeitpunkt": "2026-12-20 05:14",
-      "richtung": "fällt"
+      "zeitpunkt": "2026-12-20 08:07",
+      "richtung": "steigt"
     },
     {
       "stunde_offset": 7,
-      "zeitpunkt": "2026-12-20 06:14",
+      "zeitpunkt": "2026-12-20 09:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 8,
-      "zeitpunkt": "2026-12-20 07:14",
+      "zeitpunkt": "2026-12-20 10:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 9,
-      "zeitpunkt": "2026-12-20 08:14",
+      "zeitpunkt": "2026-12-20 11:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 10,
-      "zeitpunkt": "2026-12-20 09:14",
+      "zeitpunkt": "2026-12-20 12:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 11,
-      "zeitpunkt": "2026-12-20 10:14",
+      "zeitpunkt": "2026-12-20 13:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 12,
-      "zeitpunkt": "2026-12-20 11:14",
+      "zeitpunkt": "2026-12-20 14:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 13,
-      "zeitpunkt": "2026-12-20 12:14",
+      "zeitpunkt": "2026-12-20 15:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 14,
-      "zeitpunkt": "2026-12-20 13:14",
+      "zeitpunkt": "2026-12-20 16:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 15,
-      "zeitpunkt": "2026-12-20 14:14",
+      "zeitpunkt": "2026-12-20 17:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 16,
-      "zeitpunkt": "2026-12-20 15:14",
+      "zeitpunkt": "2026-12-20 18:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 17,
-      "zeitpunkt": "2026-12-20 16:14",
+      "zeitpunkt": "2026-12-20 19:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 18,
-      "zeitpunkt": "2026-12-20 17:14",
-      "richtung": "steigt"
+      "zeitpunkt": "2026-12-20 20:07",
+      "richtung": "fällt"
     },
     {
       "stunde_offset": 19,
-      "zeitpunkt": "2026-12-20 18:14",
-      "richtung": "steigt"
+      "zeitpunkt": "2026-12-20 21:07",
+      "richtung": "fällt"
     },
     {
       "stunde_offset": 20,
-      "zeitpunkt": "2026-12-20 19:14",
-      "richtung": "steigt"
+      "zeitpunkt": "2026-12-20 22:07",
+      "richtung": "fällt"
     },
     {
       "stunde_offset": 21,
-      "zeitpunkt": "2026-12-20 20:14",
+      "zeitpunkt": "2026-12-20 23:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 22,
-      "zeitpunkt": "2026-12-20 21:14",
+      "zeitpunkt": "2026-12-21 00:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 23,
-      "zeitpunkt": "2026-12-20 22:14",
+      "zeitpunkt": "2026-12-21 01:07",
       "richtung": "steigt"
     },
     {
       "stunde_offset": 24,
-      "zeitpunkt": "2026-12-20 23:14",
+      "zeitpunkt": "2026-12-21 02:07",
       "richtung": "steigt"
     }
   ],
