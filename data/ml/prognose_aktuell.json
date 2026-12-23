@@ -1,134 +1,134 @@
 {
-  "timestamp": "2026-12-23 18:26",
+  "timestamp": "2026-12-24 00:04",
   "station_uuid": "e1aefc4e-3ca1-4018-8d91-455b69d35d41",
   "station": "ARAL Dürener Str. 407",
-  "preis_aktuell": 2.039,
-  "nachbar_mean": 2.054,
-  "dip_oder_peak": "Dip",
-  "delta_zu_nachbarn": -0.0145,
+  "preis_aktuell": 1.999,
+  "nachbar_mean": 1.974,
+  "dip_oder_peak": "Peak",
+  "delta_zu_nachbarn": 0.025,
   "richtung_6h": "fällt",
-  "richtung_12h": "steigt",
-  "empfehlung": "heute tanken",
-  "begruendung": "Günstiger Dip — in 12h steigt der Preis wieder",
+  "richtung_12h": "fällt",
+  "empfehlung": "später tanken",
+  "begruendung": "Aktuell im Peak — Preis fällt in den nächsten Stunden",
   "prognose_stufen": [
     {
       "stunde_offset": 1,
-      "zeitpunkt": "2026-12-23 19:26",
+      "zeitpunkt": "2026-12-24 01:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 2,
-      "zeitpunkt": "2026-12-23 20:26",
+      "zeitpunkt": "2026-12-24 02:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 3,
-      "zeitpunkt": "2026-12-23 21:26",
+      "zeitpunkt": "2026-12-24 03:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 4,
-      "zeitpunkt": "2026-12-23 22:26",
+      "zeitpunkt": "2026-12-24 04:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 5,
-      "zeitpunkt": "2026-12-23 23:26",
+      "zeitpunkt": "2026-12-24 05:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 6,
-      "zeitpunkt": "2026-12-24 00:26",
+      "zeitpunkt": "2026-12-24 06:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 7,
-      "zeitpunkt": "2026-12-24 01:26",
+      "zeitpunkt": "2026-12-24 07:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 8,
-      "zeitpunkt": "2026-12-24 02:26",
+      "zeitpunkt": "2026-12-24 08:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 9,
-      "zeitpunkt": "2026-12-24 03:26",
+      "zeitpunkt": "2026-12-24 09:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 10,
-      "zeitpunkt": "2026-12-24 04:26",
+      "zeitpunkt": "2026-12-24 10:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 11,
-      "zeitpunkt": "2026-12-24 05:26",
+      "zeitpunkt": "2026-12-24 11:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 12,
-      "zeitpunkt": "2026-12-24 06:26",
-      "richtung": "steigt"
+      "zeitpunkt": "2026-12-24 12:04",
+      "richtung": "fällt"
     },
     {
       "stunde_offset": 13,
-      "zeitpunkt": "2026-12-24 07:26",
-      "richtung": "steigt"
+      "zeitpunkt": "2026-12-24 13:04",
+      "richtung": "fällt"
     },
     {
       "stunde_offset": 14,
-      "zeitpunkt": "2026-12-24 08:26",
-      "richtung": "steigt"
+      "zeitpunkt": "2026-12-24 14:04",
+      "richtung": "fällt"
     },
     {
       "stunde_offset": 15,
-      "zeitpunkt": "2026-12-24 09:26",
-      "richtung": "steigt"
+      "zeitpunkt": "2026-12-24 15:04",
+      "richtung": "fällt"
     },
     {
       "stunde_offset": 16,
-      "zeitpunkt": "2026-12-24 10:26",
+      "zeitpunkt": "2026-12-24 16:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 17,
-      "zeitpunkt": "2026-12-24 11:26",
+      "zeitpunkt": "2026-12-24 17:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 18,
-      "zeitpunkt": "2026-12-24 12:26",
+      "zeitpunkt": "2026-12-24 18:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 19,
-      "zeitpunkt": "2026-12-24 13:26",
+      "zeitpunkt": "2026-12-24 19:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 20,
-      "zeitpunkt": "2026-12-24 14:26",
+      "zeitpunkt": "2026-12-24 20:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 21,
-      "zeitpunkt": "2026-12-24 15:26",
+      "zeitpunkt": "2026-12-24 21:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 22,
-      "zeitpunkt": "2026-12-24 16:26",
+      "zeitpunkt": "2026-12-24 22:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 23,
-      "zeitpunkt": "2026-12-24 17:26",
+      "zeitpunkt": "2026-12-24 23:04",
       "richtung": "fällt"
     },
     {
       "stunde_offset": 24,
-      "zeitpunkt": "2026-12-24 18:26",
+      "zeitpunkt": "2026-12-25 00:04",
       "richtung": "fällt"
     }
   ],
