@@ -1,9 +1,9 @@
 {
-  "datum": "2026-12-31",
-  "timestamp": "2026-12-31 17:51",
+  "datum": "2027-01-01",
+  "timestamp": "2027-01-01 17:58",
   "station_uuid": "e1aefc4e-3ca1-4018-8d91-455b69d35d41",
   "station": "ARAL Dürener Str. 407",
-  "kernpreis_aktuell": 2.049,
+  "kernpreis_aktuell": 2.052,
   "ziel_modell": "K[i+1] - K[i-1] (sortierte Kerntage, wie shift im Notebook)",
   "prognose_basis_tag": "2026-12-31",
   "markt_median": null,
