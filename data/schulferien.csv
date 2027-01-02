@@ -1567,3 +1567,117 @@ datum_start,datum_ende,name,bundesland_code,bundesland_name
 2028-12-27,2029-01-06,Weihnachtsferien,DE-HB,Bremen
 2028-12-27,2029-01-12,Weihnachtsferien,DE-HE,Hessen
 2028-12-27,2029-01-06,Weihnachtsferien,DE-NI,Niedersachsen
+2029-01-29,2029-02-03,Winterferien,DE-BB,Brandenburg
+2029-01-29,2029-02-03,Winterferien,DE-BE,Berlin
+2029-02-01,2029-02-02,Halbjahresferien,DE-HB,Bremen
+2029-02-01,2029-02-02,Halbjahresferien,DE-NI,Niedersachsen
+2029-02-02,2029-02-02,Halbjahrespause,DE-HH,Hamburg
+2029-02-05,2029-02-16,Winterferien,DE-MV,Mecklenburg-Vorpommern
+2029-02-05,2029-02-10,Winterferien,DE-MV,Mecklenburg-Vorpommern
+2029-02-05,2029-02-16,Winterferien,DE-SN,Sachsen
+2029-02-05,2029-02-10,Winterferien,DE-ST,Sachsen-Anhalt
+2029-02-12,2029-02-16,Frühjahrsferien,DE-BY,Bayern
+2029-02-12,2029-02-16,Fastnachtsferien,DE-SL,Saarland
+2029-02-12,2029-02-17,Winterferien,DE-TH,Thüringen
+2029-03-05,2029-03-16,Frühjahrsferien,DE-HH,Hamburg
+2029-03-09,2029-03-09,Unterrichtsfreier Tag,DE-BE,Berlin
+2029-03-09,2029-03-09,Zusätzlicher Ferientag,DE-MV,Mecklenburg-Vorpommern
+2029-03-19,2029-04-03,Osterferien,DE-HB,Bremen
+2029-03-19,2029-04-03,Osterferien,DE-NI,Niedersachsen
+2029-03-23,2029-04-06,Osterferien,DE-SH,Schleswig-Holstein
+2029-03-26,2029-04-06,Osterferien,DE-BB,Brandenburg
+2029-03-26,2029-04-06,Osterferien,DE-BE,Berlin
+2029-03-26,2029-04-07,Osterferien,DE-BW,Baden-Württemberg
+2029-03-26,2029-04-06,Osterferien,DE-BY,Bayern
+2029-03-26,2029-04-07,Osterferien,DE-NW,Nordrhein-Westfalen
+2029-03-26,2029-04-06,Osterferien,DE-RP,Rheinland-Pfalz
+2029-03-26,2029-04-06,Osterferien,DE-SL,Saarland
+2029-03-26,2029-03-31,Osterferien,DE-ST,Sachsen-Anhalt
+2029-03-26,2029-04-07,Osterferien,DE-TH,Thüringen
+2029-03-28,2029-04-06,Osterferien,DE-MV,Mecklenburg-Vorpommern
+2029-03-29,2029-04-13,Osterferien,DE-HE,Hessen
+2029-03-29,2029-04-06,Osterferien,DE-SN,Sachsen
+2029-04-30,2029-04-30,Variabler Ferientag,DE-BB,Brandenburg
+2029-04-30,2029-04-30,Unterrichtsfreier Tag,DE-BE,Berlin
+2029-04-30,2029-04-30,Tag vor dem 1. Mai,DE-HB,Bremen
+2029-04-30,2029-04-30,Zusätzlicher Ferientag,DE-MV,Mecklenburg-Vorpommern
+2029-04-30,2029-04-30,Tag vor dem 1. Mai,DE-NI,Niedersachsen
+2029-04-30,2029-04-30,Ferientag,DE-ST,Sachsen-Anhalt
+2029-05-11,2029-05-11,Variabler Ferientag,DE-BB,Brandenburg
+2029-05-11,2029-05-11,Unterrichtsfreier Tag,DE-BE,Berlin
+2029-05-11,2029-05-11,Tag nach Himmelfahrt,DE-HB,Bremen
+2029-05-11,2029-05-18,Pfingstferien,DE-HH,Hamburg
+2029-05-11,2029-05-11,Zusätzlicher Ferientag,DE-MV,Mecklenburg-Vorpommern
+2029-05-11,2029-05-11,Tag nach Himmelfahrt,DE-NI,Niedersachsen
+2029-05-11,2029-05-11,Himmelfahrt,DE-SH,Schleswig-Holstein
+2029-05-11,2029-05-11,Unterrichtsfreier Tag,DE-SN,Sachsen
+2029-05-11,2029-05-25,Pfingstferien,DE-ST,Sachsen-Anhalt
+2029-05-11,2029-05-11,Schulfreier Tag,DE-TH,Thüringen
+2029-05-18,2029-05-22,Pfingstferien,DE-MV,Mecklenburg-Vorpommern
+2029-05-19,2029-05-22,Pfingstferien,DE-SN,Sachsen
+2029-05-22,2029-05-22,Pfingstferien,DE-BB,Brandenburg
+2029-05-22,2029-05-25,Pfingstferien,DE-BE,Berlin
+2029-05-22,2029-06-01,Pfingstferien,DE-BW,Baden-Württemberg
+2029-05-22,2029-06-01,Pfingstferien,DE-BY,Bayern
+2029-05-22,2029-05-22,Pfingstferien,DE-HB,Bremen
+2029-05-22,2029-05-22,Zusätzlicher Ferientag,DE-MV,Mecklenburg-Vorpommern
+2029-05-22,2029-05-22,Pfingstferien,DE-NI,Niedersachsen
+2029-05-22,2029-05-22,Pfingstferien,DE-NW,Nordrhein-Westfalen
+2029-05-22,2029-05-25,Pfingstferien,DE-SL,Saarland
+2029-06-18,2029-07-28,Sommerferien,DE-MV,Mecklenburg-Vorpommern
+2029-06-23,2029-07-27,Sommerferien,DE-SH,Schleswig-Holstein
+2029-06-23,2029-08-03,Sommerferien,DE-SH,Schleswig-Holstein
+2029-06-28,2029-08-11,Sommerferien,DE-BB,Brandenburg
+2029-07-01,2029-08-11,Sommerferien,DE-BE,Berlin
+2029-07-02,2029-08-10,Sommerferien,DE-HH,Hamburg
+2029-07-02,2029-08-14,Sommerferien,DE-NW,Nordrhein-Westfalen
+2029-07-16,2029-08-24,Sommerferien,DE-HE,Hessen
+2029-07-16,2029-09-01,Sommerferien,DE-MV,Mecklenburg-Vorpommern
+2029-07-16,2029-08-24,Sommerferien,DE-RP,Rheinland-Pfalz
+2029-07-16,2029-08-24,Sommerferien,DE-SL,Saarland
+2029-07-19,2029-08-29,Sommerferien,DE-HB,Bremen
+2029-07-19,2029-08-29,Sommerferien,DE-NI,Niedersachsen
+2029-07-21,2029-08-31,Sommerferien,DE-SN,Sachsen
+2029-07-21,2029-08-31,Sommerferien,DE-ST,Sachsen-Anhalt
+2029-07-21,2029-08-31,Sommerferien,DE-TH,Thüringen
+2029-07-26,2029-09-08,Sommerferien,DE-BW,Baden-Württemberg
+2029-07-30,2029-09-10,Sommerferien,DE-BY,Bayern
+2029-09-28,2029-10-19,Herbstferien,DE-SH,Schleswig-Holstein
+2029-10-01,2029-10-12,Herbstferien,DE-BB,Brandenburg
+2029-10-01,2029-10-12,Herbstferien,DE-BE,Berlin
+2029-10-01,2029-10-12,Herbstferien,DE-HH,Hamburg
+2029-10-04,2029-10-05,Tage nach dem 3. Oktober,DE-HB,Bremen
+2029-10-04,2029-10-05,Tage nach dem 3. Oktober,DE-NI,Niedersachsen
+2029-10-05,2029-10-05,Zusätzlicher Ferientag,DE-MV,Mecklenburg-Vorpommern
+2029-10-08,2029-10-19,Herbstferien,DE-SH,Schleswig-Holstein
+2029-10-15,2029-10-26,Herbstferien,DE-HE,Hessen
+2029-10-15,2029-10-27,Herbstferien,DE-NW,Nordrhein-Westfalen
+2029-10-22,2029-11-02,Herbstferien,DE-HB,Bremen
+2029-10-22,2029-10-27,Herbstferien,DE-MV,Mecklenburg-Vorpommern
+2029-10-22,2029-11-02,Herbstferien,DE-NI,Niedersachsen
+2029-10-22,2029-11-02,Herbstferien,DE-RP,Rheinland-Pfalz
+2029-10-22,2029-11-02,Herbstferien,DE-SL,Saarland
+2029-10-22,2029-11-02,Herbstferien,DE-SN,Sachsen
+2029-10-22,2029-11-03,Herbstferien,DE-TH,Thüringen
+2029-10-29,2029-11-02,Herbstferien,DE-BW,Baden-Württemberg
+2029-10-29,2029-11-02,Herbstferien,DE-BY,Bayern
+2029-10-29,2029-10-29,Zusätzlicher Ferientag,DE-MV,Mecklenburg-Vorpommern
+2029-10-29,2029-11-02,Herbstferien,DE-ST,Sachsen-Anhalt
+2029-10-30,2029-10-30,Zusätzlicher Ferientag,DE-MV,Mecklenburg-Vorpommern
+2029-11-21,2029-11-21,Buß- und Bettag,DE-BY,Bayern
+2029-12-20,2030-01-04,Weihnachtsferien,DE-NW,Nordrhein-Westfalen
+2029-12-21,2030-01-04,Weihnachtsferien,DE-BB,Brandenburg
+2029-12-21,2030-01-04,Weihnachtsferien,DE-BE,Berlin
+2029-12-21,2030-01-05,Weihnachtsferien,DE-HB,Bremen
+2029-12-21,2030-01-04,Weihnachtsferien,DE-HH,Hamburg
+2029-12-21,2030-01-04,Weihnachtsferien,DE-MV,Mecklenburg-Vorpommern
+2029-12-21,2030-01-05,Weihnachtsferien,DE-NI,Niedersachsen
+2029-12-21,2030-01-08,Weihnachtsferien,DE-SH,Schleswig-Holstein
+2029-12-21,2030-01-04,Weihnachtsferien,DE-SL,Saarland
+2029-12-21,2030-01-05,Weihnachtsferien,DE-ST,Sachsen-Anhalt
+2029-12-22,2030-01-05,Weihnachtsferien,DE-BW,Baden-Württemberg
+2029-12-22,2030-01-04,Weihnachtsferien,DE-SN,Sachsen
+2029-12-22,2030-01-04,Weihnachtsferien,DE-TH,Thüringen
+2029-12-24,2030-01-04,Weihnachtsferien,DE-BY,Bayern
+2029-12-24,2030-01-11,Weihnachtsferien,DE-HE,Hessen
+2029-12-24,2030-01-09,Weihnachtsferien,DE-RP,Rheinland-Pfalz
